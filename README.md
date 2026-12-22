@@ -36,4 +36,4 @@ Built on the idea of [Syntax Highlighter for Word](https://syntax-highlighter.k2
 
 ## Part of the Lens toolset
 
-A set of client-side security tools — [ThreatLens](https://threatlens-pied.vercel.app/) (CTI feed aggregator), [IOCLens](https://shenanigo.github.io/ioclens/) (IOC extraction), and SyntaxLens. More at [shenanigo.github.io](https://shenanigo.github.io/).
+A set of client-side security tools — [ThreatLens](https://threatlens-pied.vercel.app/) (CTI feed aggregator), [IOCLens](https://shenanigo.github.io/ioclens/) (IOC extraction), [LogLens](https://shenanigo.github.io/loglens/) (log triage), and SyntaxLens. More at [shenanigo.github.io](https://shenanigo.github.io/).
